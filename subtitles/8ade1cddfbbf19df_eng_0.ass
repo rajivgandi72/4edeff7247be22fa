@@ -1,0 +1,292 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:04.09,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.47,0:00:16.89,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:34.28,0:00:37.12,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:55.85,0:00:57.85,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:01:01.56,0:01:02.94,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:25.38,0:01:29.38,Default,,0,0,0,,Whoever jumps first
+Dialogue: 0,0:01:31.43,0:01:34.47,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:43.19,0:01:44.36,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:01:47.40,0:01:49.32,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:01:49.36,0:01:50.78,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:01:50.82,0:01:52.57,Default,,0,0,0,,I knew you'd chicken out.
+Dialogue: 0,0:01:54.82,0:01:56.28,Default,,0,0,0,,Huh? Uh!
+Dialogue: 0,0:01:56.32,0:01:58.07,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:02:01.08,0:02:02.71,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:02:04.50,0:02:06.84,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:02:16.39,0:02:19.94,Default,,0,0,0,,You play chicken
+Dialogue: 0,0:02:31.65,0:02:33.74,Default,,0,0,0,,[horn honking]
+Dialogue: 0,0:02:48.79,0:02:50.88,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:02:54.80,0:02:58.43,Default,,0,0,0,,My purse! Help! A thief!
+Dialogue: 0,0:03:03.56,0:03:06.69,Default,,0,0,0,,I'm telling you,
+Dialogue: 0,0:03:06.73,0:03:08.02,Default,,0,0,0,,Really, ma'am?
+Dialogue: 0,0:03:08.06,0:03:09.39,Default,,0,0,0,,You expect me to believe
+Dialogue: 0,0:03:09.44,0:03:12.03,Default,,0,0,0,,you saw a little green man?
+Dialogue: 0,0:03:13.15,0:03:14.19,Default,,0,0,0,,Oh.
+Dialogue: 0,0:03:15.24,0:03:16.62,Default,,0,0,0,,thump thump thump
+Dialogue: 0,0:03:16.66,0:03:17.79,Default,,0,0,0,,Hey!
+Dialogue: 0,0:03:20.08,0:03:21.79,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:03:30.46,0:03:32.13,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:03:32.17,0:03:33.34,Default,,0,0,0,,[both screaming]
+Dialogue: 0,0:03:46.35,0:03:48.60,Default,,0,0,0,,Leprechauns and batmen.
+Dialogue: 0,0:03:48.65,0:03:50.65,Default,,0,0,0,,What's Gotham coming to?
+Dialogue: 0,0:03:51.77,0:03:53.48,Default,,0,0,0,,[siren blaring]
+Dialogue: 0,0:03:53.53,0:03:55.24,Default,,0,0,0,,Leprechauns?
+Dialogue: 0,0:03:57.99,0:03:59.83,Default,,0,0,0,,[bats squeaking]
+Dialogue: 0,0:04:01.08,0:04:02.79,Default,,0,0,0,,Leprechauns, Alfred.
+Dialogue: 0,0:04:04.83,0:04:06.12,Default,,0,0,0,,Pardon?
+Dialogue: 0,0:04:06.16,0:04:07.29,Default,,0,0,0,,beep
+Dialogue: 0,0:04:08.54,0:04:10.92,Default,,0,0,0,,Not in the mood
+Dialogue: 0,0:04:10.96,0:04:13.00,Default,,0,0,0,,You think I'm crazy,
+Dialogue: 0,0:04:13.05,0:04:14.97,Default,,0,0,0,,In what sense, Master Bruce?
+Dialogue: 0,0:04:15.01,0:04:18.43,Default,,0,0,0,,Seriously, you don't believe
+Dialogue: 0,0:04:18.47,0:04:21.64,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:04:21.68,0:04:24.73,Default,,0,0,0,,Sir, I-I believe
+Dialogue: 0,0:04:24.77,0:04:26.44,Default,,0,0,0,,Maybe I need a rest.
+Dialogue: 0,0:04:26.47,0:04:29.35,Default,,0,0,0,,I do believe a break
+Dialogue: 0,0:04:29.39,0:04:31.56,Default,,0,0,0,,and crime fighting
+Dialogue: 0,0:04:31.61,0:04:34.03,Default,,0,0,0,,Perhaps a vacation.
+Dialogue: 0,0:04:34.07,0:04:35.70,Default,,0,0,0,,Sounds boring.
+Dialogue: 0,0:04:35.73,0:04:39.11,Default,,0,0,0,,- 'In the Bahamas. '
+Dialogue: 0,0:04:39.15,0:04:43.57,Default,,0,0,0,,No, Alfred, I think
+Dialogue: 0,0:04:43.62,0:04:47.21,Default,,0,0,0,,You have a fine flair
+Dialogue: 0,0:04:47.25,0:04:48.79,Default,,0,0,0,,Why, thank you, Alfred.
+Dialogue: 0,0:04:48.83,0:04:51.46,Default,,0,0,0,,[keys clacking]
+Dialogue: 0,0:04:51.50,0:04:52.96,Default,,0,0,0,,[flickering]
+Dialogue: 0,0:04:53.00,0:04:54.25,Default,,0,0,0,,The Theater District?
+Dialogue: 0,0:04:54.29,0:04:57.84,Default,,0,0,0,,Yes, I think it's time
+Dialogue: 0,0:04:57.88,0:04:59.97,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:05:08.64,0:05:10.77,Default,,0,0,0,,[sloshing]
+Dialogue: 0,0:05:29.96,0:05:32.00,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:05:37.55,0:05:39.01,Default,,0,0,0,,[coins clinking]
+Dialogue: 0,0:05:40.84,0:05:42.34,Default,,0,0,0,,[sloshing]
+Dialogue: 0,0:05:50.89,0:05:52.27,Default,,0,0,0,,Ah!
+Dialogue: 0,0:05:56.48,0:05:59.57,Default,,0,0,0,,[bell tolling]
+Dialogue: 0,0:06:06.24,0:06:09.29,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:06:33.48,0:06:34.61,Default,,0,0,0,,Hurry up!
+Dialogue: 0,0:06:34.64,0:06:37.14,Default,,0,0,0,,Hurry! Hurry! Hurry! Hurry!
+Dialogue: 0,0:06:37.19,0:06:40.03,Default,,0,0,0,,Are you ready
+Dialogue: 0,0:06:40.07,0:06:42.61,Default,,0,0,0,,I think so. I think so.
+Dialogue: 0,0:06:42.65,0:06:47.24,Default,,0,0,0,,Well, so am I. Your teacher.
+Dialogue: 0,0:06:47.28,0:06:49.91,Default,,0,0,0,,Ready, I am. Yes.
+Dialogue: 0,0:06:49.95,0:06:52.95,Default,,0,0,0,,[creature growling]
+Dialogue: 0,0:06:56.08,0:06:58.37,Default,,0,0,0,,Lesson number one is...
+Dialogue: 0,0:06:58.42,0:07:00.97,Default,,0,0,0,,[shouting]
+Dialogue: 0,0:07:02.34,0:07:05.63,Default,,0,0,0,,Children are to be seen
+Dialogue: 0,0:07:05.68,0:07:07.27,Default,,0,0,0,,We are the Underdwellers.
+Dialogue: 0,0:07:07.30,0:07:08.76,Default,,0,0,0,,We are the silent ones.
+Dialogue: 0,0:07:08.80,0:07:11.30,Default,,0,0,0,,We follow the invisible creed.
+Dialogue: 0,0:07:11.35,0:07:12.89,Default,,0,0,0,,But, but, but, but, but, but...
+Dialogue: 0,0:07:12.93,0:07:14.85,Default,,0,0,0,,...someone was talking.
+Dialogue: 0,0:07:14.89,0:07:17.56,Default,,0,0,0,,You. You, you, you were heard.
+Dialogue: 0,0:07:17.60,0:07:20.77,Default,,0,0,0,,And we all know
+Dialogue: 0,0:07:20.82,0:07:23.07,Default,,0,0,0,,Don't we, boys and girls?
+Dialogue: 0,0:07:23.86,0:07:25.95,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:07:28.53,0:07:31.95,Default,,0,0,0,,I think he needs to see
+Dialogue: 0,0:07:31.99,0:07:34.83,Default,,0,0,0,,{\i1}Yes, {\i0} I do.
+Dialogue: 0,0:07:34.87,0:07:38.33,Default,,0,0,0,,A few hours in the light
+Dialogue: 0,0:07:38.38,0:07:40.05,Default,,0,0,0,,'a bright boy. '
+Dialogue: 0,0:07:40.09,0:07:41.26,Default,,0,0,0,,thud
+Dialogue: 0,0:07:41.30,0:07:44.26,Default,,0,0,0,,And now, lesson two.
+Dialogue: 0,0:07:44.30,0:07:46.51,Default,,0,0,0,,All of you up to the streets!
+Dialogue: 0,0:07:46.55,0:07:47.97,Default,,0,0,0,,Bring back pretties
+Dialogue: 0,0:07:48.01,0:07:51.81,Default,,0,0,0,,'lots and lots of pretties
+Dialogue: 0,0:07:51.85,0:07:53.06,Default,,0,0,0,,Now!
+Dialogue: 0,0:07:56.64,0:07:59.73,Default,,0,0,0,,[cackling]
+Dialogue: 0,0:08:07.28,0:08:09.37,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:08:15.66,0:08:17.70,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:08:23.88,0:08:25.72,Default,,0,0,0,,[scanner beeping]
+Dialogue: 0,0:08:28.01,0:08:29.47,Default,,0,0,0,,I thought so.
+Dialogue: 0,0:08:29.80,0:08:31.72,Default,,0,0,0,,thud
+Dialogue: 0,0:08:31.76,0:08:33.55,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:08:51.91,0:08:54.00,Default,,0,0,0,,[train chugging]
+Dialogue: 0,0:08:57.91,0:08:59.04,Default,,0,0,0,,clang clang
+Dialogue: 0,0:09:01.79,0:09:03.67,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:09:04.29,0:09:05.83,Default,,0,0,0,,Dead bolt.
+Dialogue: 0,0:09:07.71,0:09:09.21,Default,,0,0,0,,[crackling]
+Dialogue: 0,0:09:10.72,0:09:11.89,Default,,0,0,0,,thud
+Dialogue: 0,0:09:18.52,0:09:20.02,Default,,0,0,0,,[doorknob rattling]
+Dialogue: 0,0:09:28.36,0:09:30.11,Default,,0,0,0,,clank clank clank
+Dialogue: 0,0:09:30.90,0:09:32.94,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:09:42.50,0:09:44.59,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:09:54.34,0:09:57.39,Default,,0,0,0,,Just a second, son.
+Dialogue: 0,0:09:57.43,0:09:58.60,Default,,0,0,0,,[train horn blaring]
+Dialogue: 0,0:09:58.64,0:10:00.06,Default,,0,0,0,,Wait.
+Dialogue: 0,0:10:00.43,0:10:01.76,Default,,0,0,0,,thud
+Dialogue: 0,0:10:07.15,0:10:08.40,Default,,0,0,0,,[horn blaring]
+Dialogue: 0,0:10:08.44,0:10:10.53,Default,,0,0,0,,[train chugging]
+Dialogue: 0,0:10:19.45,0:10:20.70,Default,,0,0,0,,bang
+Dialogue: 0,0:10:28.17,0:10:29.17,Default,,0,0,0,,Open.
+Dialogue: 0,0:10:29.21,0:10:30.34,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:10:40.18,0:10:42.10,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:10:57.70,0:10:58.74,Default,,0,0,0,,vroom
+Dialogue: 0,0:11:04.37,0:11:06.00,Default,,0,0,0,,[bats squeaking]
+Dialogue: 0,0:11:06.04,0:11:07.54,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:11:13.01,0:11:14.93,Default,,0,0,0,,Good evening, Alfred.
+Dialogue: 0,0:11:14.97,0:11:16.56,Default,,0,0,0,,Sir.
+Dialogue: 0,0:11:16.59,0:11:19.26,Default,,0,0,0,,Might this wee one
+Dialogue: 0,0:11:19.30,0:11:21.93,Default,,0,0,0,,This, Alfred, is our guest.
+Dialogue: 0,0:11:21.97,0:11:23.60,Default,,0,0,0,,I'd like you
+Dialogue: 0,0:11:23.64,0:11:27.10,Default,,0,0,0,,Me? But I know nothing
+Dialogue: 0,0:11:27.15,0:11:28.73,Default,,0,0,0,,You'll do fine.
+Dialogue: 0,0:11:28.77,0:11:30.81,Default,,0,0,0,,Feed him, clean him
+Dialogue: 0,0:11:30.86,0:11:32.53,Default,,0,0,0,,Well, perhaps...
+Dialogue: 0,0:11:33.28,0:11:34.57,Default,,0,0,0,,'... not in that order. '
+Dialogue: 0,0:11:39.24,0:11:40.49,Default,,0,0,0,,[curtain rattling]
+Dialogue: 0,0:11:41.87,0:11:44.25,Default,,0,0,0,,Rise and shine,
+Dialogue: 0,0:11:44.29,0:11:46.50,Default,,0,0,0,,Time to be up and about.
+Dialogue: 0,0:11:57.01,0:11:59.14,Default,,0,0,0,,First a bath, don't you think?
+Dialogue: 0,0:12:01.68,0:12:03.39,Default,,0,0,0,,Do you have a name?
+Dialogue: 0,0:12:04.72,0:12:08.14,Default,,0,0,0,,I hope you don't expect me
+Dialogue: 0,0:12:10.44,0:12:13.15,Default,,0,0,0,,Pete? Leon?
+Dialogue: 0,0:12:13.19,0:12:15.78,Default,,0,0,0,,How about a little help?
+Dialogue: 0,0:12:15.82,0:12:17.53,Default,,0,0,0,,[Alfred grunts]
+Dialogue: 0,0:12:17.57,0:12:20.20,Default,,0,0,0,,Gotcha. Ha-ha-ha!
+Dialogue: 0,0:12:20.24,0:12:23.37,Default,,0,0,0,,You'll feel much better
+Dialogue: 0,0:12:24.20,0:12:26.33,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:29.08,0:12:31.37,Default,,0,0,0,,'And smell better too, I trust. '
+Dialogue: 0,0:12:32.09,0:12:34.22,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:12:43.22,0:12:44.56,Default,,0,0,0,,chomp
+Dialogue: 0,0:12:47.02,0:12:48.98,Default,,0,0,0,,slosh
+Dialogue: 0,0:12:49.02,0:12:52.69,Default,,0,0,0,,Frog, the the rolls,
+Dialogue: 0,0:12:53.73,0:12:55.77,Default,,0,0,0,,You're not Frog!
+Dialogue: 0,0:12:57.32,0:12:59.11,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:12:59.15,0:13:01.07,Default,,0,0,0,,He's not here!
+Dialogue: 0,0:13:01.11,0:13:02.45,Default,,0,0,0,,Not here!
+Dialogue: 0,0:13:02.49,0:13:04.78,Default,,0,0,0,,And after all I've done for you
+Dialogue: 0,0:13:04.83,0:13:07.17,Default,,0,0,0,,ungrateful little monsters.
+Dialogue: 0,0:13:07.20,0:13:09.75,Default,,0,0,0,,I took you in
+Dialogue: 0,0:13:09.79,0:13:12.96,Default,,0,0,0,,It is I who{\i1} care{\i0} for you!
+Dialogue: 0,0:13:13.00,0:13:15.71,Default,,0,0,0,,I who{\i1} provide{\i0} for you.
+Dialogue: 0,0:13:15.75,0:13:18.13,Default,,0,0,0,,And only{\i1} I{\i0} who knows
+Dialogue: 0,0:13:18.17,0:13:20.34,Default,,0,0,0,,what's good for you!
+Dialogue: 0,0:13:20.38,0:13:23.34,Default,,0,0,0,,Would you rather I sent you
+Dialogue: 0,0:13:23.39,0:13:26.64,Default,,0,0,0,,Back to those who hurt you
+Dialogue: 0,0:13:29.64,0:13:33.69,Default,,0,0,0,,There will be nothing to eat
+Dialogue: 0,0:13:33.73,0:13:35.32,Default,,0,0,0,,Now, out with you!
+Dialogue: 0,0:13:35.36,0:13:37.57,Default,,0,0,0,,Out with you!
+Dialogue: 0,0:13:45.82,0:13:49.24,Default,,0,0,0,,Now, now, let's start
+Dialogue: 0,0:13:49.29,0:13:52.17,Default,,0,0,0,,Knife, fork, spoon.
+Dialogue: 0,0:13:55.42,0:13:58.13,Default,,0,0,0,,Oh, dear, I could've sworn I...
+Dialogue: 0,0:13:58.17,0:14:01.30,Default,,0,0,0,,Oh, no matter.
+Dialogue: 0,0:14:01.34,0:14:03.30,Default,,0,0,0,,slurp slurp slurp
+Dialogue: 0,0:14:03.34,0:14:05.43,Default,,0,0,0,,chomp chomp chomp
+Dialogue: 0,0:14:06.89,0:14:09.60,Default,,0,0,0,,I wash, you dry.
+Dialogue: 0,0:14:09.64,0:14:13.56,Default,,0,0,0,,Now then, doesn't it feel good
+Dialogue: 0,0:14:16.19,0:14:17.73,Default,,0,0,0,,What? Wait!
+Dialogue: 0,0:14:17.77,0:14:19.52,Default,,0,0,0,,clang clank clang
+Dialogue: 0,0:14:19.57,0:14:20.70,Default,,0,0,0,,Charming.
+Dialogue: 0,0:14:26.53,0:14:28.62,Default,,0,0,0,,thud thud thud
+Dialogue: 0,0:14:29.49,0:14:31.07,Default,,0,0,0,,Ah!
+Dialogue: 0,0:14:31.12,0:14:32.46,Default,,0,0,0,,thud thud thud
+Dialogue: 0,0:14:32.50,0:14:34.59,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:14:38.25,0:14:41.59,Default,,0,0,0,,(Alfred)
+Dialogue: 0,0:14:41.63,0:14:42.96,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:14:43.01,0:14:45.39,Default,,0,0,0,,I wonder if I was
+Dialogue: 0,0:14:46.93,0:14:49.02,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:00.11,0:15:03.61,Default,,0,0,0,,Oh, dear.
+Dialogue: 0,0:15:03.65,0:15:06.07,Default,,0,0,0,,You must put it down
+Dialogue: 0,0:15:07.49,0:15:11.20,Default,,0,0,0,,Children and guns
+Dialogue: 0,0:15:11.24,0:15:15.04,Default,,0,0,0,,It wasn't loaded,
+Dialogue: 0,0:15:15.08,0:15:16.87,Default,,0,0,0,,I need your help.
+Dialogue: 0,0:15:17.71,0:15:19.21,Default,,0,0,0,,[growls]
+Dialogue: 0,0:15:29.68,0:15:32.06,Default,,0,0,0,,[sloshing]
+Dialogue: 0,0:15:49.16,0:15:50.45,Default,,0,0,0,,Evidence.
+Dialogue: 0,0:15:51.16,0:15:53.29,Default,,0,0,0,,[camera clicking]
+Dialogue: 0,0:15:56.75,0:15:58.25,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:16:07.88,0:16:09.97,Default,,0,0,0,,[growling]
+Dialogue: 0,0:16:23.90,0:16:27.07,Default,,0,0,0,,[bell tolling]
+Dialogue: 0,0:16:36.96,0:16:38.17,Default,,0,0,0,,creak
+Dialogue: 0,0:16:38.92,0:16:40.09,Default,,0,0,0,,crash
+Dialogue: 0,0:16:42.21,0:16:44.55,Default,,0,0,0,,I don't know
+Dialogue: 0,0:16:44.59,0:16:47.34,Default,,0,0,0,,did this to you, but it's over.
+Dialogue: 0,0:16:47.38,0:16:50.30,Default,,0,0,0,,And from now on, you'll be
+Dialogue: 0,0:16:50.34,0:16:52.97,Default,,0,0,0,,I think we'll have something
+Dialogue: 0,0:16:53.01,0:16:54.22,Default,,0,0,0,,[growling]
+Dialogue: 0,0:16:54.26,0:16:56.10,Default,,0,0,0,,Yes, we will.
+Dialogue: 0,0:16:58.14,0:17:00.98,Default,,0,0,0,,Welcome our guests.
+Dialogue: 0,0:17:01.02,0:17:03.11,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:08.36,0:17:10.11,Default,,0,0,0,,[growling]
+Dialogue: 0,0:17:12.37,0:17:14.25,Default,,0,0,0,,[bell tolling]
+Dialogue: 0,0:17:16.95,0:17:18.49,Default,,0,0,0,,snap
+Dialogue: 0,0:17:18.54,0:17:20.63,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:34.55,0:17:38.35,Default,,0,0,0,,Crush him!
+Dialogue: 0,0:17:43.48,0:17:44.52,Default,,0,0,0,,Huh!
+Dialogue: 0,0:17:44.56,0:17:46.35,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:48.69,0:17:50.78,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:54.03,0:17:55.70,Default,,0,0,0,,thump thump
+Dialogue: 0,0:17:55.74,0:17:57.58,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:17:57.62,0:18:00.21,Default,,0,0,0,,I'll show you who's the ruler
+Dialogue: 0,0:18:00.25,0:18:02.21,Default,,0,0,0,,Put him down.
+Dialogue: 0,0:18:02.25,0:18:03.42,Default,,0,0,0,,Now!
+Dialogue: 0,0:18:03.46,0:18:07.38,Default,,0,0,0,,It's feeding time
+Dialogue: 0,0:18:07.42,0:18:09.76,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:18:09.80,0:18:11.89,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:18:17.26,0:18:19.35,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:18:22.06,0:18:23.56,Default,,0,0,0,,slosh slosh
+Dialogue: 0,0:18:28.19,0:18:29.90,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:34.70,0:18:36.04,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:36.07,0:18:37.20,Default,,0,0,0,,snap
+Dialogue: 0,0:18:39.99,0:18:42.49,Default,,0,0,0,,snap snap snap
+Dialogue: 0,0:18:42.54,0:18:43.67,Default,,0,0,0,,Great.
+Dialogue: 0,0:18:46.38,0:18:48.88,Default,,0,0,0,,And I thought
+Dialogue: 0,0:18:48.92,0:18:50.71,Default,,0,0,0,,(Sewer King)
+Dialogue: 0,0:18:50.76,0:18:52.64,Default,,0,0,0,,Bravo.
+Dialogue: 0,0:18:52.67,0:18:56.93,Default,,0,0,0,,You've caused me
+Dialogue: 0,0:18:56.97,0:18:58.72,Default,,0,0,0,,Yes, yes, yes, you have.
+Dialogue: 0,0:18:58.76,0:19:01.43,Default,,0,0,0,,You've hurt my pretty pets
+Dialogue: 0,0:19:01.47,0:19:04.60,Default,,0,0,0,,and you've frightened
+Dialogue: 0,0:19:04.64,0:19:06.98,Default,,0,0,0,,Beloved children?
+Dialogue: 0,0:19:07.02,0:19:08.52,Default,,0,0,0,,Yes.
+Dialogue: 0,0:19:08.56,0:19:12.94,Default,,0,0,0,,I feed them, I clothe them,
+Dialogue: 0,0:19:12.99,0:19:15.83,Default,,0,0,0,,and I teach them a trade.
+Dialogue: 0,0:19:15.86,0:19:17.65,Default,,0,0,0,,And now...
+Dialogue: 0,0:19:17.70,0:19:21.00,Default,,0,0,0,,...I will teach you something.
+Dialogue: 0,0:19:22.04,0:19:24.08,Default,,0,0,0,,[Batman grunting]
+Dialogue: 0,0:19:27.50,0:19:28.75,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:28.79,0:19:30.63,Default,,0,0,0,,Grab my hand!
+Dialogue: 0,0:19:30.67,0:19:33.38,Default,,0,0,0,,Neve-e-er!
+Dialogue: 0,0:19:33.42,0:19:35.09,Default,,0,0,0,,splash
+Dialogue: 0,0:19:39.10,0:19:42.39,Default,,0,0,0,,A gruesome fate
+Dialogue: 0,0:19:42.43,0:19:44.35,Default,,0,0,0,,[Sewer King laughing]
+Dialogue: 0,0:19:44.39,0:19:46.43,Default,,0,0,0,,(Sewer King)
+Dialogue: 0,0:19:46.48,0:19:50.73,Default,,0,0,0,,I told you, they're my pretties.
+Dialogue: 0,0:19:50.77,0:19:52.36,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:19:52.40,0:19:54.74,Default,,0,0,0,,Have a nice swim.
+Dialogue: 0,0:19:54.78,0:19:57.91,Default,,0,0,0,,[laughing continues]
+Dialogue: 0,0:19:59.62,0:20:00.79,Default,,0,0,0,,bang
+Dialogue: 0,0:20:00.83,0:20:01.87,Default,,0,0,0,,clank
+Dialogue: 0,0:20:03.08,0:20:04.12,Default,,0,0,0,,swoosh
+Dialogue: 0,0:20:04.70,0:20:05.70,Default,,0,0,0,,snap snap snap
+Dialogue: 0,0:20:05.75,0:20:06.88,Default,,0,0,0,,splash
+Dialogue: 0,0:20:07.54,0:20:08.67,Default,,0,0,0,,Later.
+Dialogue: 0,0:20:09.13,0:20:10.13,Default,,0,0,0,,[growls]
+Dialogue: 0,0:20:27.64,0:20:28.89,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:20:30.90,0:20:32.94,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:20:34.07,0:20:35.65,Default,,0,0,0,,What? You!
+Dialogue: 0,0:20:41.57,0:20:43.66,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:20:46.08,0:20:47.29,Default,,0,0,0,,[train horn blaring]
+Dialogue: 0,0:20:47.33,0:20:49.42,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:20:55.30,0:20:57.14,Default,,0,0,0,,Why? Why?
+Dialogue: 0,0:20:57.17,0:20:58.50,Default,,0,0,0,,Why?
+Dialogue: 0,0:20:58.55,0:21:02.10,Default,,0,0,0,,I don't pass sentence.
+Dialogue: 0,0:21:02.14,0:21:03.89,Default,,0,0,0,,But this time...
+Dialogue: 0,0:21:03.93,0:21:07.43,Default,,0,0,0,,This time I am sorely tempted
+Dialogue: 0,0:21:07.47,0:21:09.47,Default,,0,0,0,,to do the job myself.
+Dialogue: 0,0:21:09.52,0:21:11.61,Default,,0,0,0,,[indistinct chatter on radio]
+Dialogue: 0,0:21:14.57,0:21:16.61,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:21:23.49,0:21:25.45,Default,,0,0,0,,The light.
+Dialogue: 0,0:21:25.49,0:21:27.20,Default,,0,0,0,,[chuckling]
+Dialogue: 0,0:21:47.18,0:21:49.68,Default,,0,0,0,,[theme music]
